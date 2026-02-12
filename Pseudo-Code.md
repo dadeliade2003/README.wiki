@@ -38,3 +38,74 @@ FUNCTION returnBook(memberID, bookID)
     DISPLAY "Book returned successfully"
 
 END FUNCTION
+FUNCTION registerMember(memberID, name)
+
+    CREATE new Member object
+    SET member.memberID = memberID
+    SET member.name = name
+    INITIALISE member.borrowedBooks as empty list
+
+    ADD member to listOfMembers
+
+    DISPLAY "Member registered successfully"
+
+END FUNCTION
+
+
+FUNCTION addBook(bookID, title, author)
+
+    CREATE new Book object
+    SET book.bookID = bookID
+    SET book.title = title
+    SET book.author = author
+    SET book.status = "Available"
+
+    ADD book to listOfBooks
+
+    DISPLAY "Book added successfully"
+
+END FUNCTION
+
+
+FUNCTION processBorrow(memberID, bookID)
+
+    FIND member in listOfMembers using memberID
+    FIND book in listOfBooks using bookID
+
+    IF member not found
+        DISPLAY "Member not found"
+        RETURN
+
+    IF book not found
+        DISPLAY "Book not found"
+        RETURN
+
+    CALL member.borrowBook(bookID)
+
+END FUNCTION
+
+
+FUNCTION processReturn(memberID, bookID)
+
+    FIND member in listOfMembers using memberID
+    FIND book in listOfBooks using bookID
+
+    IF member not found
+        DISPLAY "Member not found"
+        RETURN
+
+    IF book not found
+        DISPLAY "Book not found"
+        RETURN
+
+    CALL member.returnBook(bookID)
+
+END FUNCTION
+
+
+
+
+
+
+
+
