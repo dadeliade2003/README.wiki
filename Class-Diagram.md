@@ -1,4 +1,4 @@
-# UML Class Diagram
+# Class Diagram
 
 This diagram represents the structure of the Smart Library Management System (SLMS), showing the main classes, their attributes, methods, and relationships.
 
