@@ -1,17 +1,17 @@
 # Functional Requirements
 
-The system shall allow a librarian to add a new book to the library.
+R1: The system shall allow a registered member to borrow a book if the book is available.
 
-The system shall allow a librarian to register a new member.
+R2: The system shall prevent a member from borrowing a book if the book status is "Borrowed".
 
-The system shall allow a member to borrow a book if it is available.
+R3: The system shall enforce a maximum borrowing limit of five books per member.
 
-The system shall prevent borrowing if the book is already borrowed.
+R4: The system shall allow a member to return a borrowed book.
 
-The system shall allow a member to return a borrowed book.
+R5: The system shall update the book status to "Borrowed" when successfully borrowed.
 
-The system shall update the status of a book when it is borrowed or returned.
+R6: The system shall update the book status to "Available" when successfully returned.
 
-The system shall store and manage a list of books.
+R7: The system shall store and manage a collection of books within the library.
 
-The system shall store and manage a list of members.
+R8: The system shall store and manage a collection of registered members.
