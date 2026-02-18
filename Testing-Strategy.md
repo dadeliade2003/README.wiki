@@ -4,54 +4,60 @@
 ## Test cases
 
 Test Cases
-Test Case 1 – Successful Borrow
+Test Case 1 – Successful Borrow (Validates R1, R5)
 
-Action:
-Member borrows an available book.
-
+Requirement(s): R1, R5
+Action: Member borrows an available book.
 Expected Result:
 
-* Book status changes to "Borrowed"
+* Book status changes to "Borrowed".
 
-* Book is added to member’s borrowed list
+* Book is added to the member’s borrowed list.
 
-* Success message is displayed
+* Confirmation message is displayed.
 
-Test Case 2 – Borrow Unavailable Book
+Test Case 2 – Borrow Unavailable Book (Validates R2)
 
-Action:
-Member attempts to borrow a book that is already borrowed.
-
+Requirement(s): R2
+Action: Member attempts to borrow a book that is already borrowed.
 Expected Result:
 
-* Borrowing is denied
+* Borrowing is denied.
 
-* Error message displayed
+* Error message is displayed.
 
-* Book status remains unchanged
+* Book status remains unchanged.
 
-Test Case 3 – Borrow Limit Exceeded
+Test Case 3 – Borrow Limit Exceeded (Validates R3)
 
-Action:
-Member attempts to borrow a sixth book.
-
+Requirement(s): R3
+Action: Member attempts to borrow a sixth book.
 Expected Result:
 
-* Borrowing is denied
+* Borrowing is denied.
 
-* Message: "Borrowing limit reached"
+* Message indicating borrowing limit is reached.
 
-* No changes to book or member records
+* No changes are made to system records.
 
-Test Case 4 – Successful Return
+Test Case 4 – Successful Return (Validates R4, R6)
 
-Action:
-Member returns a borrowed book.
-
+Requirement(s): R4, R6
+Action: Member returns a borrowed book.
 Expected Result:
 
-* Book status changes to "Available"
+* Book status changes to "Available".
 
-* Book removed from member’s borrowed list
+* Book is removed from the member’s borrowed list.
 
-* Confirmation message displayed
+* Confirmation message is displayed.
+
+Test Case 5 – System Storage Validation (Validates R7, R8)
+
+Requirement(s): R7, R8
+Action: Add new book and register new member.
+Expected Result:
+
+* Book is added to library collection.
+
+* Member is added to member collection.
