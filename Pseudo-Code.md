@@ -15,12 +15,11 @@ FUNCTION borrowBook(memberID, bookID)
         DISPLAY "Borrowing limit reached"
         RETURN
 
-    SET book status to "Borrowed"
-    ADD book to member's borrowed list
+   SET book status to "Borrowed"
+   ADD book to member's borrowedBooks list
+   DISPLAY "Book borrowed successfully"
 
-    DISPLAY "Book borrowed successfully"
-
-END FUNCTION
+  END FUNCTION
 
 
 FUNCTION returnBook(memberID, bookID)
@@ -102,7 +101,32 @@ FUNCTION processReturn(memberID, bookID)
 
 END FUNCTION
 
+## Explanation of Pseudo Code
 
+borrowBook(memberID, bookID)
+
+The borrowBook function first searches for the member and the book using their respective IDs. This ensures that both objects exist before any operation is performed.
+
+The function then validates three conditions:
+
+It checks whether the member is registered.
+
+It verifies that the book is currently available.
+
+It ensures that the member has not exceeded the borrowing limit.
+
+If any of these conditions fail, the function displays an appropriate message and terminates early using RETURN.
+
+If all conditions are satisfied, the system updates the book’s status to "Borrowed" and adds the book to the member’s borrowedBooks list. A confirmation message is then displayed.
+
+
+returnBook(memberID, bookID)
+
+The returnBook function locates the member and the book using their IDs. It checks whether the book is currently marked as borrowed.
+
+If the book is not borrowed, the function displays a message and exits.
+
+If valid, the system updates the book’s status to "Available" and removes the book from the member’s borrowed list. A confirmation message is displayed to indicate successful return.
 
 
 
