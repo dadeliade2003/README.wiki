@@ -35,7 +35,7 @@ Methods:
 - return(Book b)
 - getBorrowedBooks()
 
-### 3. Library
+### 3. Library System
 Manages the overall system operations.
 
 Attributes:
