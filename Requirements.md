@@ -28,3 +28,27 @@ R13: The administrator can add new members and librarians, and can also remove m
 R14: The administrator can set library rules, such as setting up limits for borrowing a book, and notify members with a due date 
 
 R15: The system will set a reservation expiry date up to 3 days
+
+Here’s a clean, copy‑pasteable list for your document, starting at **R16** and with no file references:
+
+R16 – The system shall prevent a member from borrowing more than 5 books at the same time and display a suitable error message when the limit is reached.  
+
+R17 – The system shall assign a due period (e.g. 14 days) when a book is borrowed and maintain this as an attribute of the book.  
+
+R18 – The system shall provide an `isOverdue` check that can identify when a borrowed book has passed its due period and report this in the console output.  
+
+R19 – The system shall reject an attempt to return a book that is not currently recorded as Borrowed and display an explanatory message.  
+
+R20 – The system shall allow a member to reserve a book that is currently Borrowed, changing its status to Reserved and storing the reserving member’s ID.  
+
+R21 – The system shall prevent borrowing of a book that is Reserved by another member and display a suitable error message.  
+
+R22 – The system shall model different user roles (Person, User, Member, Admin) using inheritance and shall override `displayRole` to demonstrate polymorphism.  
+
+R23 – The system shall allow an Admin user to create new Member accounts and add them to an internal collection in memory.  
+
+R24 – The system shall allow an Admin user to remove an existing Member account by ID from the internal collection and report success or failure.  
+
+R25 – The system shall provide automated console tests that demonstrate normal flows and key edge cases (borrow limit, invalid return, invalid reservation, reservation blocking, and polymorphism via base‑class pointers).
+
+
