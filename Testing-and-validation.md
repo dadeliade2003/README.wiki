@@ -26,3 +26,5 @@ This test run demonstrates several automated tests executed in sequence. First, 
 <img width="1505" height="762" alt="testing 01" src="https://github.com/user-attachments/assets/e53fbf65-6a89-4d45-b7c9-3bc284901a3d" />
 
 
+<img width="1418" height="326" alt="testing 09" src="https://github.com/user-attachments/assets/6189058a-cc98-4fea-9479-b46aad46dd44" />
+After executing the automated console tests, the system prints a final “Library Summary” section to show the overall state of the library. This output displays the total number of books and members currently stored, and breaks books down by status (available, borrowed, reserved). In the test run shown, the summary confirms that all 6 books and 1 member created in the test data are correctly tracked, with 5 books borrowed and 1 still available. This demonstrates that the borrowing, returning and reservation logic updates the internal collections as expected and provides a clear overview for the librarian at the end of a session.
