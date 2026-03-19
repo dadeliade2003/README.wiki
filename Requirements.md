@@ -60,3 +60,6 @@ R4 – Usability: The system shall provide a simple text‑based console interfa
 
 R5 – Testability: The system shall support testability by providing clearly defined functions and automated console test cases with observable output (including a final library summary).
 
+R6 – Security: The system shall restrict access to member‑specific operations (such as viewing personal loans) to a simulated “logged‑in” user, so that test data for other members is not exposed by default.
+
+R7 – Scalability constraints: The prototype shall support at least a small collection of books and members (for example 10–20 books and several members) without any noticeable drop in performance during the demo.
