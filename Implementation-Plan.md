@@ -38,3 +38,6 @@ Implementation Strategy
 * Test each function individually before integrating.
 
 * Use a main() function to simulate system behaviour.
+
+## Implemented Features and Enhancements
+In the final implementation, the planned class structure was extended to support several additional behaviours. The Member class not only stores a list of borrowed books, but also provides functions to list a member’s current loans and to check for overdue items based on a fixed due date. The Book class tracks its current status (available, borrowed, reserved), which is updated automatically whenever borrow, return or reserve operations are performed. A set of helper functions in the main program implement searching by title or author, generating an overdue list, and simulating a simple login so that actions are performed on a specific member. Finally, the program executes a sequence of automated console tests and prints a library summary showing the total books, members and status counts, making it easy to verify that the implementation meets the stated requirements.
