@@ -99,6 +99,54 @@ FUNCTION processReturn(memberID, bookID)
 
     CALL member.returnBook(bookID)
 
+FUNCTION createMember(newId, newName, membersList)
+
+    CREATE member WITH id = newId, name = newName
+    ADD member TO membersList
+    PRINT "Admin created member", newId, newName
+END FUNCTION
+
+FUNCTION createMember(newId, newName, membersList)
+
+    CREATE member WITH id = newId, name = newName
+    ADD member TO membersList
+    PRINT "Admin created member", newId, newName
+
+END FUNCTION
+FUNCTION removeMember(targetId, membersList)
+
+    FOR EACH member IN membersList
+        IF member.id == targetId THEN
+            REMOVE member FROM membersList
+            PRINT "Admin removed member", targetId
+            RETURN
+        END IF
+    END FOR
+
+    PRINT "Member", targetId, "not found"
+
+END FUNCTION
+START PROGRAM
+
+INITIALISE list of books
+CREATE Member Alice
+CREATE Admin Super Admin
+
+// Automated tests
+RUN Test 1: borrow 5 books
+RUN Test 2: attempt 6th borrow (expect fail)
+RUN Test 3: set book overdue and check isOverdue
+RUN Test 4: reservation behaviour
+RUN Test 5–7: invalid return and reservation edge cases
+RUN Test 8: polymorphism using Person pointer
+
+// Admin demo
+Admin creates new member
+Admin removes existing member
+DISPLAY final member list
+
+END PROGRAM
+
 END FUNCTION
 
 ## Explanation of Pseudo Code
