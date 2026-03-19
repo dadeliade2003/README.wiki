@@ -29,8 +29,6 @@ R14: The administrator can set library rules, such as setting up limits for borr
 
 R15: The system will set a reservation expiry date up to 3 days
 
-Here’s a clean, copy‑pasteable list for your document, starting at **R16** and with no file references:
-
 R16 – The system shall prevent a member from borrowing more than 5 books at the same time and display a suitable error message when the limit is reached.  
 
 R17 – The system shall assign a due period (e.g. 14 days) when a book is borrowed and maintain this as an attribute of the book.  
@@ -51,4 +49,14 @@ R24 – The system shall allow an Admin user to remove an existing Member accoun
 
 R25 – The system shall provide automated console tests that demonstrate normal flows and key edge cases (borrow limit, invalid return, invalid reservation, reservation blocking, and polymorphism via base‑class pointers).
 
+## Non functional Requirements
+R1 – Performance: The system shall respond to common operations (searching, borrowing, returning) within a fraction of a second for the small data sets used in this prototype.
+
+R2 – Consistency: The system shall maintain data consistency so that every borrow, return, and reserve operation leaves book and member records in a valid state.
+
+R3 – Maintainability: The system shall be maintainable and extensible by using an object‑oriented design with clear classes and encapsulated member functions.
+
+R4 – Usability: The system shall provide a simple text‑based console interface with clear prompts and error messages so that users can perform basic tasks without prior training.
+
+R5 – Testability: The system shall support testability by providing clearly defined functions and automated console test cases with observable output (including a final library summary).
 
