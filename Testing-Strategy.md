@@ -1,4 +1,16 @@
 # Testing Strategy
+| Test ID | Requirement / Rule                         | Test Description                                              | Expected Result                                                                 | Actual Result |
+|--------|---------------------------------------------|----------------------------------------------------------------|---------------------------------------------------------------------------------|--------------|
+| T1     | Member can borrow books when available      | Member borrows an available book                              | Status changes to **Borrowed**, borrowed count increases, success message shown | As expected  |
+| T2     | Borrow limit of 5 books                     | Same member attempts to borrow a 6th book                     | Borrowing refused, message about limit reached, borrowed count stays at 5       | As expected  |
+| T3     | Overdue detection                           | Set due days for a book to negative and call `isOverdue()`    | Function returns true, message indicates book is overdue                        | As expected  |
+| T4     | Return only borrowed books                  | Try to return a book that was never borrowed                  | Return refused, message says book was not borrowed                              | As expected  |
+| T5     | Reserve only borrowed books                 | Try to reserve a book that is Available                       | Reservation refused, message says book is not currently borrowed                | As expected  |
+| T6     | Reservation of a borrowed book              | Second member reserves a book currently Borrowed              | Status changes to **Reserved**, `reservedById` set to reserving member’s ID     | As expected  |
+| T7     | Reservation blocks other borrowers          | Different member tries to borrow a Reserved book              | Borrowing refused, message says book is reserved by another member              | As expected  |
+| T8     | Polymorphism via base pointer               | Call `displayRole()` through `Person*` pointing to a Member   | Correct overridden method runs, printing the member role                        | As expected  |
+
+
 
 ## Testing Approach
 ## Test cases
