@@ -8,9 +8,15 @@
 | T5     | Reserve only borrowed books                 | Try to reserve a book that is Available                       | Reservation refused, message says book is not currently borrowed                | As expected  |
 | T6     | Reservation of a borrowed book              | Second member reserves a book currently Borrowed              | Status changes to **Reserved**, `reservedById` set to reserving member’s ID     | As expected  |
 | T7     | Reservation blocks other borrowers          | Different member tries to borrow a Reserved book              | Borrowing refused, message says book is reserved by another member              | As expected  |
-| T8     | Polymorphism via base pointer               | Call `displayRole()` through `Person*` pointing to a Member   | Correct overridden method runs, printing the member role                        | As expected  |
-
-
+| T8     | Polymorphism via base pointer               | Call `displayRole()` through `Person*` pointing to a Member   | Correct overridden method runs, 
+| T9  | Search existing book by title                | Call `searchBooksByTitle(books, "ExistingTitle")` where at least one book matches           | Matching book(s) printed with correct ID, title and author                                      | Search for books by title                    |
+| T10 | Search non‑existent book title               | Call `searchBooksByTitle(books, "MissingTitle")`                                             | Message "No books found" shown, no book details printed                                         | Handle unsuccessful search clearly           |
+| T11 | List borrowed books for member with loans    | After a member borrows some books, call `listBorrowedBooksForMember(books, thatMember)`     | Console lists exactly the books that member has borrowed                                        | View personal borrowing information          |
+| T12 | List borrowed books for member with no loans | Call `listBorrowedBooksForMember(books, memberWithoutLoans)` for a member with no current loans | Message that there are no books currently borrowed by this member                               | Clear output when member has no active loans |
+| T13 | Show overdue books (at least one overdue)    | Make one book overdue so `isOverdue()` is true, then call `showOverdueBooks(books)`         | That book appears under "Overdue Books" with correct details                                    | Identify and report overdue books            |
+| T14 | Show overdue books (none overdue)            | Ensure all books are within due date, then call `showOverdueBooks(books)`                   | Message "There are no overdue books at the moment" printed                                      | Handle "no overdue" case clearly             |
+| T15 | Simulated login with valid member ID         | Run `simulateLoginById(members, books)` and enter a valid existing member ID                | "Login successful" with member name/ID shown and that member’s borrowed books listed            | Member login and view of borrowing info      |
+| T16 | Simulated login with invalid member ID       | Run `simulateLoginById(members, books)` and enter an ID that does not exist                 | "Login failed: no member with that ID" shown, program continues without crashing                | Safe handling of invalid login attempts      |
 
 ## Testing Approach
 ## Test cases
