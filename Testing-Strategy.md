@@ -79,3 +79,36 @@ Expected Result:
 * Book is added to library collection.
 
 * Member is added to member collection.
+
+Test Case 6 – Search Existing Book (Validates R2, R7)
+Requirement(s): R2, R7
+Action: Member searches for a book by a title that exists.
+Expected Result:
+
+* Matching book details are displayed (ID, title, author).
+
+* Book status (e.g. “Available” or “Borrowed”) is shown correctly.
+
+* No error message is displayed.
+
+Test Case 7 – Search Non‑existent Book (Validates R2)
+Requirement(s): R2
+Action: Member searches for a book using a title that does not exist.
+Expected Result:
+
+* A clear “No books found” style message is displayed.
+
+* No book details are shown.
+
+* System continues running without errors.
+
+Test Case 8 – View Member’s Borrowed Books (Validates R1, R5)
+Requirement(s): R1, R5
+Action: Member views their current borrowed books list.
+Expected Result:
+
+* All books currently borrowed by the member are listed with correct titles and IDs.
+
+* Members with no loans see a message indicating there are no borrowed books.
+
+* Information matches the internal system records.
