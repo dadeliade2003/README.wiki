@@ -112,3 +112,47 @@ Expected Result:
 * Members with no loans see a message indicating there are no borrowed books.
 
 * Information matches the internal system records.
+
+Test Case 9 – Overdue Book Detection (Validates R6, R9)
+Requirement(s): R6, R9
+Action: A borrowed book is set past its due date and the system checks for overdue books.
+Expected Result:
+
+* The overdue book appears in the overdue list with correct title and ID.
+
+* A message clearly indicates that the book is overdue.
+
+* No books that are still within their due date are marked as overdue.
+
+Test Case 10 – No Overdue Books (Validates R6)
+Requirement(s): R6
+Action: System checks for overdue books when all loans are within their allowed period.
+Expected Result:
+
+* A clear message is displayed stating there are no overdue books.
+
+* No book details are listed.
+
+* System continues running without errors.
+
+Test Case 11 – Simulated Login Success (Validates R1)
+Requirement(s): R1
+Action: User enters a valid existing member ID in the simulated login.
+Expected Result:
+
+* A “Login successful” message is displayed with the member’s name and ID.
+
+* The member’s current borrowed books are shown.
+
+* Information matches the stored member and book data.
+
+Test Case 12 – Simulated Login Failure (Validates R1)
+Requirement(s): R1
+Action: User enters a member ID that does not exist in the system.
+Expected Result:
+
+* A “Login failed: member not found” style message is displayed.
+
+* No member or book data is shown.
+
+* Program continues without crashing or corrupting data.
